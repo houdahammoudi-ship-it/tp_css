@@ -1,0 +1,81 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: rgb(245, 243, 135);
+    text-align: center;
+    height: 100;
+}
+.titre{
+    
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(185, 82, 82);
+    font-weight: bold;
+    text-transform:uppercase ;
+    text-shadow: 2px 2px 2px black;
+}
+main{
+    height: 75vh;
+    background-color: rgb(166, 217, 233);
+}
+aside{
+    float: left;
+    width: 20%;
+    background-color: rgb(228, 205, 131);
+    height: 75vh;
+
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    gap: 10;
+    margin-top:20px ;
+    margin-left: 50px;
+}
+li{
+    background-color: darksalmon;
+    list-style-type: none;
+    height: 30;
+    width: 100px;
+    margin-bottom: 10;
+    text-align: center;
+    margin-top: 5;
+    padding-top: 10;
+    border-radius: 10;
+}
+a{
+    color: white;
+    font-weight: bold;
+    font-size: 26px;
+    text-decoration: none;
+}
+a:hover{
+    color: brown;
+    font-size: 32;
+}
+.message{
+    font-style: italic;
+    font-weight: bold;
+    color: rgb(56, 42, 47);
+    font-size: 21;
+}
+section {
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100%;
+
+
+
+}
+footer{
+  background-color: rgb(245, 243, 135);
+    text-align: center;
+    height: 10vh;
+    display: grid;
+    place-items: center;
+}
